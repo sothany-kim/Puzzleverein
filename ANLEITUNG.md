@@ -38,7 +38,7 @@ Das Menü steht in jeder Seite oben. Änderungen in allen 7 Dateien gleich mache
 1. github.com → Konto anlegen → „New repository“ → Name z. B. `puzzleverein-website`, **Public**.
 2. „uploading an existing file“ → den **Inhalt** dieses Ordners hineinziehen (inkl. Ordner `assets`) → „Commit changes“.
 3. Settings → Pages → Source: „Deploy from a branch“, Branch `main`, Ordner `/ (root)` → Save.
-4. Nach 1–2 Minuten: Testadresse `https://BENUTZERNAME.github.io/puzzleverein-website/`. Alles testen.
+4. Nach 1–2 Minuten: Testadresse `https://sothany-kim.github.io/puzzleverein/`. Alles testen.
 
 ## Domain puzzleverein.at verbinden
 1. GitHub: Settings → Pages → Custom domain: `puzzleverein.at` → Save.
