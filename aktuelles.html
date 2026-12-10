@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aktuelles – Puzzleverein Österreich</title>
+<meta name="description" content="Der Puzzleverein Österreich – Treffen, Puzzle-Tausch und die Österreichische Meisterschaft im Speedpuzzeln.">
+<link rel="icon" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
+
+<!-- ===== MENÜ (bei Änderungen in allen Seiten gleich anpassen) ===== -->
+<header class="site">
+  <div class="wrap bar">
+    <a class="brand" href="index.html" aria-label="Puzzleverein Österreich – Startseite">
+      <img src="assets/logo.png" width="56" height="56" style="height:56px" alt="Puzzleverein Österreich">
+      <span class="fallback">Puzzleverein Österreich</span>
+    </a>
+    <button class="burger" aria-expanded="false" aria-controls="hauptmenue">Menü</button>
+    <nav class="main" id="hauptmenue" aria-label="Hauptmenü">
+      <ul>
+        <li><a href="aktuelles.html" aria-current="page">Aktuelles</a></li>
+        <li><a href="ueber-uns.html">Über uns</a></li>
+        <li><a href="puzzle-swap.html">Puzzle Swap</a></li>
+        <li><a class="ext" href="https://meisterschaft.puzzleverein.at/" target="_blank" rel="noopener">Meisterschaft<span class="sr"> (öffnet in neuem Tab)</span></a></li>
+        <li><a class="cta" href="mitgliedschaft.html">Mitglied werden</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="inhalt">
+  <section class="page" data-page="aktuelles" aria-labelledby="h-news">
+    <div class="page-head" style="--c:var(--sky)">
+      <div class="wrap">
+        <span class="eyebrow" style="color:var(--beige)">Aktuelles</span>
+        <h1 id="h-news">Neuigkeiten &amp; Berichte</h1>
+        <p class="lead">Meisterschaften, Turniere und alles, was sich im Puzzleverein tut.</p>
+      </div>
+    </div>
+    <div class="edge" style="--c:var(--sky)"></div>
+    <div class="band">
+      <div class="wrap">
+        <div class="news all" id="news-all">
+          <!--
+            NEUEN BEITRAG ANLEGEN:
+            1. Den Block <article> ... </article> unten kopieren und GANZ OBEN hier einfügen.
+            2. id (ohne Leerzeichen/Umlaute), Datum, Kategorie, Titel und Text anpassen.
+            3. Farbe: --c:var(--tomato) / --teal / --sky / --mustard / --plum
+            Die Startseite zeigt automatisch die 3 obersten Beiträge.
+          -->
+          <article class="post" id="2026-02-meisterschaft-2" style="--c:var(--tomato)">
+            <div><time>15. Februar 2026</time><span class="tag">Meisterschaft</span></div>
+            <h3>Die 2. Österreichische Meisterschaft im Speedpuzzeln kommt!</h3>
+            <div class="body">
+              <p>Es ist schon bald wieder soweit – Österreichs Speedpuzzle-Meisterschaft geht in die zweite Runde!</p>
+            </div>
+          </article>
+
+          <article class="post" id="2025-04-anmeldung" style="--c:var(--tomato)">
+            <div><time>8. April 2025</time><span class="tag">Meisterschaft</span></div>
+            <h3>Anmeldung geöffnet für die Speed-Puzzle-Meisterschaft 2025</h3>
+            <div class="body">
+              <p>Schnappt euch gleich einen Platz!</p>
+            </div>
+          </article>
+
+          <article class="post" id="2025-03-save-the-date" style="--c:var(--tomato)">
+            <div><time>1. März 2025</time><span class="tag">Meisterschaft</span></div>
+            <h3>Save the Date! Die 1. Österreichische Meisterschaft im Speedpuzzeln</h3>
+            <div class="body">
+              <p>Es ist soweit – Österreich bekommt seine erste offizielle Speedpuzzle-Meisterschaft!</p>
+            </div>
+          </article>
+
+          <article class="post" id="2024-12-puzzle-schach" style="--c:var(--teal)">
+            <div><time>12. Dezember 2024</time><span class="tag">Event</span></div>
+            <h3>Puzzle, Spaß und Spannung – unser erstes Puzzle-Schach-Turnier</h3>
+            <div class="body">
+              <p>Am 7. Dezember 2024 war es soweit: Unser erstes Puzzle-Schach-Turnier fand in Graz statt – und was für ein Spaß es war! Gemeinsam mit dem Ludovico durften wir in einer tollen Atmosphäre ein spannendes Event gestalten, bei dem sich Puzzle-Fans und Neulinge gleichermaßen an der Herausforderung versuchten.</p>
+            </div>
+          </article>
+
+          <article class="post" id="2024-10-wjpc" style="--c:var(--sky)">
+            <div><time>1. Oktober 2024</time><span class="tag">International</span></div>
+            <h3>Österreich glänzt bei der WJPC 2024</h3>
+            <div class="body">
+              <p>Die Weltmeisterschaft im Speedpuzzeln (WJPC 2024) ist vorbei – und was für ein Erfolg für Österreich!</p>
+            </div>
+          </article>
+
+          <article class="post" id="2024-09-guinness" style="--c:var(--sky)">
+            <div><time>15. September 2024</time><span class="tag">International</span></div>
+            <h3>Feuer uns an beim WJPC 2024 Guinness World Record Event!</h3>
+            <div class="body">
+              <p>Der Puzzleverein Österreich wurde eingeladen, eines der Nationalteams beim diesjährigen Guinness World Record Attempt Event zu stellen!</p>
+            </div>
+          </article>
+
+          <article class="post" id="2024-06-spielefest" style="--c:var(--teal)">
+            <div><time>16. Juni 2024</time><span class="tag">Event</span></div>
+            <h3>Speedpuzzling-Bewerb vom VJPC am Spielefest</h3>
+            <div class="body">
+              <p>Am Spielefest 2024 im Wiener Austria Center hat der Vienna Jigsaw Puzzle Club den ersten Speedpuzzlebewerb in Person in Österreich auf die Beine gestellt!</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <h4>Puzzleverein Österreich</h4>
+        <p style="opacity:.85;margin:0">Treffen, Tauschen und Speedpuzzeln für Puzzle-Fans in ganz Österreich.</p>
+      </div>
+      <div>
+        <h4>Verein</h4>
+        <ul>
+          <li><a href="ueber-uns.html">Über uns</a></li>
+          <li><a href="mitgliedschaft.html">Mitgliedschaft</a></li>
+          <li><a href="https://tauschen.puzzleverein.at/" target="_blank" rel="noopener">Puzzle Swap ↗</a></li>
+          <li><a href="https://meisterschaft.puzzleverein.at/" target="_blank" rel="noopener">Meisterschaft ↗</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Rechtliches</h4>
+        <ul>
+          <li><a href="impressum.html">Impressum</a></li>
+          <li><a href="datenschutz.html">Datenschutz</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="fine">© <span id="year"></span> Puzzleverein Österreich</div>
+  </div>
+</footer>
+
+<script src="assets/main.js"></script>
+</body>
+</html>

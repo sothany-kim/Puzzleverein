@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mitgliedschaft – Puzzleverein Österreich</title>
+<meta name="description" content="Der Puzzleverein Österreich – Treffen, Puzzle-Tausch und die Österreichische Meisterschaft im Speedpuzzeln.">
+<link rel="icon" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
+
+<!-- ===== MENÜ (bei Änderungen in allen Seiten gleich anpassen) ===== -->
+<header class="site">
+  <div class="wrap bar">
+    <a class="brand" href="index.html" aria-label="Puzzleverein Österreich – Startseite">
+      <img src="assets/logo.png" width="56" height="56" style="height:56px" alt="Puzzleverein Österreich">
+      <span class="fallback">Puzzleverein Österreich</span>
+    </a>
+    <button class="burger" aria-expanded="false" aria-controls="hauptmenue">Menü</button>
+    <nav class="main" id="hauptmenue" aria-label="Hauptmenü">
+      <ul>
+        <li><a href="aktuelles.html">Aktuelles</a></li>
+        <li><a href="ueber-uns.html">Über uns</a></li>
+        <li><a href="puzzle-swap.html">Puzzle Swap</a></li>
+        <li><a class="ext" href="https://meisterschaft.puzzleverein.at/" target="_blank" rel="noopener">Meisterschaft<span class="sr"> (öffnet in neuem Tab)</span></a></li>
+        <li><a class="cta" href="mitgliedschaft.html" aria-current="page">Mitglied werden</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="inhalt">
+  <section class="page" data-page="mitgliedschaft" aria-labelledby="h-member">
+    <div class="page-head" style="--c:var(--mustard);--fg:var(--ink)">
+      <div class="wrap">
+        <span class="eyebrow" style="color:var(--plum)">Mitgliedschaft</span>
+        <h1 id="h-member">Werde Teil des Puzzlevereins.</h1>
+        <p class="lead">Füll einfach das Formular aus. Wir melden uns per E-Mail mit allen weiteren Infos.</p>
+      </div>
+    </div>
+    <div class="edge" style="--c:var(--mustard)"></div>
+    <div class="band">
+      <div class="wrap two">
+        <div>
+          <h2>Das bekommst du</h2>
+          <div class="price"><b>20 €</b><span>pro Jahr</span></div>
+          <ul class="benefits">
+            <li style="--c:var(--tomato)"><span aria-hidden="true">✉️</span><div><strong>Exklusiver Newsletter</strong><small>Einmal im Monat: Termine, Neuigkeiten und Puzzle-Tipps aus dem Verein</small></div></li>
+            <li style="--c:var(--teal)"><span aria-hidden="true">💬</span><div><strong>Vereins-WhatsApp-Gruppe</strong><small>Direkter Draht zu anderen Mitgliedern für Treffen, Fragen und Austausch</small></div></li>
+            <li style="--c:var(--sky)"><span aria-hidden="true">🏆</span><div><strong>Vergünstigungen</strong><small>Ermäßigte Teilnahme bei Meisterschaften und Vereinsausflügen</small></div></li>
+            <li style="--c:var(--mustard)"><span aria-hidden="true">⇄</span><div><strong>Zugang zum Puzzle Swap</strong><small>Tausche Puzzles mit Mitgliedern in ganz Österreich</small></div></li>
+          </ul>
+          <h3 style="margin-top:28px">So läuft die Anmeldung</h3>
+          <ol class="steps">
+            <li><div><h3>Antrag ausfüllen</h3><p>Das dauert etwa zwei Minuten.</p></div></li>
+            <li><div><h3>Beitrag überweisen</h3><p>Du bekommst per E-Mail die Bankverbindung für den Jahresbeitrag von 20 €.</p></div></li>
+            <li><div><h3>Willkommen!</h3><p>Nach Zahlungseingang schalten wir Newsletter, WhatsApp-Gruppe und Puzzle Swap für dich frei.</p></div></li>
+          </ol>
+        </div>
+
+        <div>
+          <form class="antrag" id="antrag" name="mitgliedsantrag" method="POST" action="https://api.web3forms.com/submit" novalidate>
+            <!-- Web3Forms: Access Key von web3forms.com hier eintragen (kostenlos, kommt per E-Mail) -->
+            <input type="hidden" name="access_key" value="HIER-ACCESS-KEY-EINTRAGEN">
+            <input type="hidden" name="subject" value="Neuer Mitgliedsantrag – Puzzleverein Österreich">
+            <input type="hidden" name="from_name" value="Website puzzleverein.at">
+            <input type="checkbox" name="botcheck" class="sr" tabindex="-1" aria-hidden="true" autocomplete="off">
+
+            <h2 style="font-size:1.6rem">Mitgliedsantrag</h2>
+            <div class="formerror" id="formerror" role="alert">Bitte prüfe die markierten Felder.</div>
+
+            <fieldset>
+              <legend>Persönliche Daten</legend>
+              <div class="grid">
+                <div class="field"><label for="vorname">Vorname</label><input id="vorname" name="vorname" autocomplete="given-name" required><div class="err">Bitte gib deinen Vornamen an.</div></div>
+                <div class="field"><label for="nachname">Nachname</label><input id="nachname" name="nachname" autocomplete="family-name" required><div class="err">Bitte gib deinen Nachnamen an.</div></div>
+                <div class="field full"><label for="email">E-Mail-Adresse</label><input id="email" name="email" type="email" autocomplete="email" required><div class="err">Bitte gib eine gültige E-Mail-Adresse an.</div></div>
+                <div class="field full"><label for="geburtsdatum">Geburtsdatum</label><input id="geburtsdatum" name="geburtsdatum" type="date" autocomplete="bday" required><div class="err">Bitte gib ein gültiges Geburtsdatum an.</div></div>
+              </div>
+            </fieldset>
+
+            <fieldset style="margin-top:22px">
+              <legend>Adresse</legend>
+              <div class="grid">
+                <div class="field full"><label for="strasse">Straße und Hausnummer</label><input id="strasse" name="strasse" autocomplete="street-address" required><div class="err">Bitte gib Straße und Hausnummer an.</div></div>
+                <div class="field plz"><label for="plz">PLZ</label><input id="plz" name="plz" inputmode="numeric" autocomplete="postal-code" pattern="{4,5}" required><div class="err">Bitte gib eine gültige PLZ an.</div></div>
+                <div class="field"><label for="ort">Ort</label><input id="ort" name="ort" autocomplete="address-level2" required><div class="err">Bitte gib deinen Wohnort an.</div></div>
+              </div>
+            </fieldset>
+
+            <div class="field" style="margin-top:22px">
+              <label for="mitteilung">Mitteilung <span class="opt">(optional)</span></label>
+              <textarea id="mitteilung" name="mitteilung" placeholder="Wie bist du auf uns gestoßen? Gibt es etwas, das wir wissen sollten?"></textarea>
+            </div>
+
+            <div style="display:grid;gap:12px;margin-top:20px">
+              <label class="check" id="chk-ds-wrap"><input type="checkbox" id="datenschutz" name="datenschutz" required> <span>Ich habe die <a href="datenschutz.html">Datenschutzerklärung</a> gelesen und bin einverstanden, dass meine Daten zur Verwaltung der Mitgliedschaft verarbeitet werden.</span></label>
+              <label class="check"><input type="checkbox" name="statuten"> <span>Ich möchte die Vereinsstatuten per E-Mail zugeschickt bekommen. <span class="hint">(optional)</span></span></label>
+            </div>
+
+            <div class="btns" style="margin-top:24px">
+              <button class="btn primary" type="submit" id="submitbtn">Antrag absenden</button>
+            </div>
+            <p class="hint" style="margin-top:12px">Jahresbeitrag 20 €. Die Mitgliedschaft gilt ab Zahlungseingang.</p>
+          </form>
+
+          <div class="success" id="success" role="status" aria-live="polite">
+            <div class="big" aria-hidden="true">🧩</div>
+            <h2>Danke, <span id="s-name">du</span>!</h2>
+            <p>Dein Antrag ist bei uns angekommen. Du bekommst in Kürze eine Bestätigung an <strong id="s-mail"></strong>.</p>
+            <div class="iban">
+              <strong>Jahresbeitrag: 20 €</strong><br>
+              Empfänger: Puzzleverein Österreich<br>
+              IBAN: AT00 0000 0000 0000 0000 <!-- ECHTE IBAN EINTRAGEN --><br>
+              Verwendungszweck: Mitgliedsbeitrag + dein Name
+            </div>
+            <div class="btns" style="justify-content:center"><a class="btn ghost" href="index.html">Zur Startseite</a></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <h4>Puzzleverein Österreich</h4>
+        <p style="opacity:.85;margin:0">Treffen, Tauschen und Speedpuzzeln für Puzzle-Fans in ganz Österreich.</p>
+      </div>
+      <div>
+        <h4>Verein</h4>
+        <ul>
+          <li><a href="ueber-uns.html">Über uns</a></li>
+          <li><a href="mitgliedschaft.html">Mitgliedschaft</a></li>
+          <li><a href="https://tauschen.puzzleverein.at/" target="_blank" rel="noopener">Puzzle Swap ↗</a></li>
+          <li><a href="https://meisterschaft.puzzleverein.at/" target="_blank" rel="noopener">Meisterschaft ↗</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Rechtliches</h4>
+        <ul>
+          <li><a href="impressum.html">Impressum</a></li>
+          <li><a href="datenschutz.html">Datenschutz</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="fine">© <span id="year"></span> Puzzleverein Österreich</div>
+  </div>
+</footer>
+
+<script src="assets/main.js"></script>
+</body>
+</html>
