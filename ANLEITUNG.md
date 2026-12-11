@@ -22,23 +22,7 @@ Datei öffnen, Text zwischen den Tags ändern (z. B. `<p>Dein Text</p>`), speich
 In `aktuelles.html` steht eine Anleitung im Kommentar: einen `<article>`-Block kopieren, ganz oben einfügen, Inhalt anpassen.
 
 ## Menü ändern
-Das Menü steht in jeder Seite oben. Änderungen in allen 7 Dateien gleich machen.
-
-## Vor dem Livegang ausfüllen
-- `impressum.html`: ZVR-Zahl, Adresse, Vertretung
-- `datenschutz.html`: vollständige Datenschutzerklärung (inkl. Hinweis auf GitHub Pages und Web3Forms)
-- `mitgliedschaft.html`: echte IBAN und Web3Forms Access Key
-
-## Formular einrichten (Web3Forms, gratis)
-1. Auf web3forms.com die Vereins-Mailadresse eingeben → Access Key kommt per Mail.
-2. In `mitgliedschaft.html` `HIER-ACCESS-KEY-EINTRAGEN` durch den Key ersetzen.
-3. Jeder Antrag kommt danach als E-Mail an diese Adresse.
-
-## Online stellen (GitHub Pages, gratis)
-1. github.com → Konto anlegen → „New repository“ → Name z. B. `puzzleverein-website`, **Public**.
-2. „uploading an existing file“ → den **Inhalt** dieses Ordners hineinziehen (inkl. Ordner `assets`) → „Commit changes“.
-3. Settings → Pages → Source: „Deploy from a branch“, Branch `main`, Ordner `/ (root)` → Save.
-4. Nach 1–2 Minuten: Testadresse `https://sothany-kim.github.io/puzzleverein/`. Alles testen.
+Das Menü steht in jeder Seite oben. Änderungen müssen in allen Dateien gemacht werden.
 
 ## Domain puzzleverein.at verbinden
 1. GitHub: Settings → Pages → Custom domain: `puzzleverein.at` → Save.
